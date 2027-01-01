@@ -1,22 +1,24 @@
-# GX3 KeyMatch (`v1.0.1`)
+# GX3 KeyMatch
 
 ![Android 10-17](https://img.shields.io/badge/Android-10--17-00E5A3?style=flat-square)
-![Zygisk](https://img.shields.io/badge/Zygisk-Compatible-0EA5E9?style=flat-square)
+![Latest](https://img.shields.io/badge/Release-v1.0.1-0EA5E9?style=flat-square)
 
-Automatic RKP keybox OEM & device manufacturer alignment companion for **Magisk, KernelSU, KernelSU Next, and APatch**.
+Lightweight companion module that keeps your device brand aligned automatically with your active attestation profile — no reboot needed.
 
 ## Highlights
-- Automatically detects active RKP profile OEM and keeps Java & Native manufacturer properties aligned.
-- **Zero-reboot live switching** when your active profile changes.
-- **Camera-Safe System Mode** protects camera services on sensitive devices.
-- **Smart Sync Default** — zero manual per-app setup required.
-- Clean dark offline cockpit WebUI.
+- Zero-config **Smart** mode out of the box
+- Updates live without rebooting
+- Camera-safe by default
+- Clean offline WebUI
 
-## Installation
+## Install
 1. Download `GX3-KeyMatch-v1.0.1.zip` from [Releases](https://github.com/GX3-MAJOR/GX3-KeyMatch/releases/latest).
-2. Flash in **Magisk** (Official / Canary / Alpha / Kitsune Mask), **KernelSU / KernelSU Next**, **SukiSU / SukiSU Ultra / Nova**, **ReSukiSU (BakaSU)**, **KowSU**, **RKSU**, **MKSU**, **APatch**, or **FolkPatch** alongside your active Zygisk provider (**ZygiskNext / ReZygisk / NeoZygisk / MeowZygisk / FolkZygisk / Magisk Zygisk**) and integrity module.
-3. Reboot your device.
+2. Flash in **Magisk**, **KernelSU**, or **APatch** (or any compatible fork) alongside your Zygisk & integrity setup.
+3. Reboot.
 
-## Support
-- **Community & Updates:** https://t.me/GreatGamingGurus
+## Support & Bug Reports
+Open a GitHub Issue or reach out directly:
+- **YouTube:** https://youtube.com/@GX3MAJOR
+- **Instagram:** https://instagram.com/gx3_major
+- **Telegram Updates:** https://t.me/GreatGamingGurus
 - **Private / Custom Work:** https://t.me/GX3_MAJOR
